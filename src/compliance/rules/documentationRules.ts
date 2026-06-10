@@ -7,7 +7,7 @@ export type DocumentationInput = {
   vaporComplianceDocExists?: boolean;
 };
 
-const WORKBENCH_TEXT = 'Vapor UI Compliance Workbench';
+export const WORKBENCH_TEXT = 'Vapor UI Compliance Workbench';
 
 /**
  * Checks documentation requirements:
